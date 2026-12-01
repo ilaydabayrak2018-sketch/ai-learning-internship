@@ -15,8 +15,10 @@ Bu depo, yapay zeka ve veri bilimi staj programı sürecinde gerçekleştirilen 
 4. [Data Science & Exploratory Data Analysis (EDA)](#4-data-science--exploratory-data-analysis-eda)
 5. [Data Visualization](#5-data-visualization)
 6. [Machine Learning Fundamentals](#6-machine-learning-fundamentals)
-7. [Presentations](#presentations)
-8. [Weekly Reports](#weekly-reports)
+7. [First ML Model](#7-first-ml-model)
+8. [Model Evaluation & Error Analysis](#8-model-evaluation--error-analysis)
+9. [Presentations](#presentations)
+10. [Weekly Reports](#weekly-reports)
 
 
 ##  Dizin Yapısı ve Modüller
@@ -46,12 +48,26 @@ Bu depo, yapay zeka ve veri bilimi staj programı sürecinde gerçekleştirilen 
 Klasör: `06_ml_fundamentals/`
 * `06_ml_fundamentals.md`: Makine öğrenmesi temel kavramları (Supervised, Unsupervised), problem türleri (Classification, Regression, Clustering), modelleme bileşenleri (Feature, Target, Training, Train/Test Split) ve gerçek hayat senaryoları analizi.
 
+### 7. First ML Model
+
+Klasör: `07_first_ml_model/`
+
+* `07_first_ml_model.ipynb`: Iris veri seti üzerinde train/test ayrımı, Decision Tree ve Random Forest sınıflandırma modelleri kurma, tahmin üretme ve Accuracy, Precision, Recall ile F1 metrikleriyle değerlendirme.
+
+### 8. Model Evaluation & Error Analysis
+
+Klasör: `08_model_evaluation/`
+
+* `08_model_evaluation.ipynb`: Iris sınıflandırma modellerinin eğitim/test başarımlarını karşılaştırma, aşırı öğrenme (overfitting) kontrolü, confusion matrix üretimi ve hatalı tahminlerin (örneğin test 14 ve 29. indeksler) hata analizi.
+
+
 #### Presentations
 
 Klasör: `presentations/`
 
 * `01_Presentation.pdf`
 * `04_presentation.pdf`
+* `08_ilk_machine_learning_modelim_sunum.pdf`
 
 ### Weekly Reports
 Klasör: `weekly_reports/`
@@ -61,7 +77,8 @@ Klasör: `weekly_reports/`
 - `04_weekly_report.pdf`
 - `05_weekly_report.pdf`
 - `06_weekly_report.pdf`
-  
+- `07_weekly_report.pdf`
+- `08_weekly_report.pdf`
 ## Kullanılan Araçlar 
 * **Diller:** Python
 * **Ortamlar:** Google Colab
