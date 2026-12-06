@@ -32,84 +32,82 @@ Eğitilmiş modelin daha önce hiç görmediği yeni girdi verilerini alarak bir
 
 ### Problem Türleri:  Regression, Classification, Clustering
 
-1- Regression (Regresyon):
+Problem Türleri:  Regression, Classification, Clustering
 
+1- Regression (Regresyon):
 Sayı doğrusu üzerinde sürekli (continuous) bir değer tahmin eder. Ne kadar?" veya "Kaç tane?" sorularına yanıt arar. Çıktı sonsuz sayıda olası sayısal değer alabilir.
-Örnek: İstanbul'daki bir dairenin büyüklüğüne, konumuna ve yaşına bakarak piyasa değerini tahmin etmek.
+
+Örnek: Antrenman süresi, ortalama nabız değeri ve egzersiz türüne bakarak bir seans sonunda yakılan toplam kalori miktarını (kcal) tahmin etmek.
 
 2- Classification (Sınıflandırma):
-
 Veriyi önceden tanımlanmış kesikli (discrete) sınıflardan birine atar. "Bu A mı yoksa B mi?" (Binary / İkili Sınıflandırma) veya "Bu A mı, B mi, C mi?" (Multi-class / Çok Sınıflı Sınıflandırma) sorularına yanıt verir. Çoğu sınıflandırma modeli doğrudan sınıf adını değil, o sınıfa ait olma olasılığını (0 ile 1 arasında bir değer) üretir.
-Örnek: Bir hastanın tahlil sonuçlarına bakarak "Diyabet Pozitif" veya "Diyabet Negatif" tahmini yapmak.
+
+Örnek: Bir ürün için yazılan müşteri yorumuna bakarak yorumu "Olumlu" veya "Olumsuz" olarak ayırmak.
 
 3- Clustering (Kümeleme):
 
 Etiketsiz verileri özellik benzerliklerine göre kümelere ayırır. Denetimsiz bir yöntemdir, model hangi kümenin ne anlama geldiğini bilmez, sadece bu veri noktaları birbirine yakın, şu noktalar ise uzak tespitini yapar.
-Örnek: Bir müzik uygulamasının, kullanıcıların dinlediği şarkıların tempo, akustiklik ve enstrüman özelliklerine bakarak benzer dinleme alışkanlıklarına sahip dinleyici grupları yani kullanıcı segmentleri oluşturması.
+Örnek: Bir e-ticaret sitesindeki müşterilerin alışveriş sıklığına, sepet tutarına ve indirim kullanım oranına bakarak etiket olmadan benzer alışveriş alışkanlıklarına sahip müşteri segmentleri oluşturmak.
 
-------------------------------------------------------------------------------------------
-
+----------------------------------------------------------------------------------------------------------------------------------------------------
 1. Classification (Sınıflandırma) Örneği
    
 E-posta gelen kutusuna gelen mesajın Spam / İstenmeyen olup olmadığının filtrelenmesi.
 
-•	Input:
+Input:
 
-Gönderici e-posta adresinin alan adı uzantısı (güvenilir kurumsal alan adı mı yoksa şüpheli/ücretsiz bir servis mi).
+Müşterinin yazdığı yorum metni ve yorumdaki anahtar kelimeler.
 
-E-posta gövdesinde geçen belirli anahtar kelimelerin sıklığı ("ücretsiz", "hemen tıkla", "çekiliş kazandınız", "şifre yenileme").
+Verilen yıldız puanı
 
-Mesaj gövdesindeki harici web bağlantısı (URL) sayısı ve bu bağlantıların IP/alan adı güvenlik puanı.
+Satıcının puanı ve kargo teslim süresi
 
-Mesajdaki büyük harf ve ünlem işareti kullanım oranı.
+Ürünün iade edilip edilmediği
 
-•	Output:
+Output:
 
-İkili (binary) etiket: Spam (1) veya Spam Değil (0).
+İkili (binary) etiket: Olumlu Yorum (1) veya Olumsuz Yorum (0) 
 
-•	Neden Bu Problem Türü: Modelden beklenen sonuç sayısal ve sürekli bir büyüklük değil, veriyi önceden belirlenmiş sonlu ve kesikli (discrete) sınıflardan birine yerleştirmektir. Eğitim verisinde her e-postanın gerçekte spam olup olmadığı (hedef etiket - label) önceden bilinir, bu nedenle etiketli veriye dayalı bir denetimli öğrenme (supervised learning) ve sınıflandırma (classification) problemidir.
+Neden Bu Problem Türü: Modelden beklenen sonuç sürekli bir sayı değil, yorumu önceden belirlenmiş kesikli sınıflardan birine yerleştirmektir. Geçmiş Trendyol yorumlarında hangi yorumların olumlu/olumsuz olduğu bilindiği için denetimli öğrenme (supervised learning) kapsamında bir sınıflandırma (classification) problemidir.
+
 
 3. Regression (Regresyon) Örneği
    
-Ankara'da kiralık bir dairenin aylık kira bedelinin piyasa şartlarına göre tahmin edilmesi.
+Evden işe veya okula giderken yola çıkış saatine, trafiğe ve hava durumuna bakarak varış süresini (dakika olarak) tahmin etmek.
 
-•	Input: 
+Input: 
 
-Dairenin metrekaresi.
+Yola çıkılan saat ve gün (hafta içi / hafta sonu).
 
-Bulunduğu ilçe ve semt.
+Hava durumu (yağmurlu, karlı, açık).
 
-Binanın yaşı ve bulunduğu kat.
+Güzergahtaki trafik yoğunluğu ve seçilen yol.
 
-Toplu taşıma duraklarına yürüme mesafesi.
+Output:
 
-Isınma türü ve oda sayısı.
+Toplam yolculuk süresi
 
-•	Output:
-
-Aylık kira tutarı.
-
-•	Neden Bu Problem Türü: Tahmin edilmek istenen hedef değişken belirli sınıflar veya kategoriler değil, sayı doğrusu üzerinde sürekli, ölçülebilir ve teorik olarak sonsuz sayıda ara değer alabilen sayısal bir büyüklüktür. Girdi özellikleri ile parasal değer arasındaki sayısal ilişki öğrenildiği için denetimli bir regresyon (regression) problemidir.
+Neden Bu Problem Türü: Tahmin edilen hedef değişken (yolculuk süresi), belirli kategorik sınıflar değil; sayı doğrusu üzerinde sürekli ve ara değerler alabilen sayısal bir büyüklüktür. Geçmiş yolculuk süreleri bilindiği için denetimli regresyon (regression) problemidir.
 
 5. Clustering (Kümeleme) Örneği
 
-Bir dijital müzik platformunun , kullanıcıları dinleme alışkanlıklarına göre müzik profili segmentlerine ayırması.
+Bir kütüphanedeki veya kitaplıktaki kitapları hiçbir etiket vermeden uzunluğuna, konularına ve ne sıklıkla okunduğuna bakarak benzer gruplara ayırmak.
 
-•	Input:
+Input:
 
-Kullanıcının gün içinde müzik dinlediği saat aralıkları (sabah, öğle, gece).
+Kitabın sayfa sayısı.
 
-Dinlenen parçaların ortalama akustiklik ve tempo değerleri.
+Ne sıklıkla ödünç alındığı veya okunduğu.
 
-Parçaları sonuna kadar dinleme veya şarkı atlama sıklığı.
+İçeriğindeki teknik/kurgu/güncel kelime yoğunluğu.
 
-Haftalık toplam dinleme süresi (dakika).
+Output :
 
-•	Output :
+Doğal kitap grupları (Örn: kısa ve hızlı okunan kitaplar, uzun ve derinlikli kitaplar, sık tercih edilen popüler kitaplar).
 
-Doğal kullanıcı kümeleri (Örn: Küme 0: Gece dinleyicileri, Küme 1: Yüksek tempolu spor ve motivasyon müzikçileri, Küme 2: Gün boyu kesintisiz arka plan pop dinleyicileri).
+Neden Bu Problem Türü: Veride önceden belirlenmiş bir grup etiketi veya hedef yoktur. Model, kitapları yalnızca özelliklerinin birbirine olan benzerliğine göre denetimsiz (unsupervised learning) olarak gruplar.
 
-•	Neden Bu Problem Türü: Veri kümesinde önceden tanımlanmış bir doğru cevap, yani önceden belirlenmiş bir kullanıcı sınıfı veya hedef etiket (y) yoktur. Model, kullanıcıları vektör uzayındaki dinleme özelliklerinin birbirine olan geometrik benzerliklerine göre tamamen denetimsiz (unsupervised learning) olarak doğal gruplara kümelemektedir.
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 
