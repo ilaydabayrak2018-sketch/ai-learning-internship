@@ -17,8 +17,9 @@ Bu depo, yapay zeka ve veri bilimi staj programı sürecinde gerçekleştirilen 
 6. [Machine Learning Fundamentals](#6-machine-learning-fundamentals)
 7. [First ML Model](#7-first-ml-model)
 8. [Model Evaluation & Error Analysis](#8-model-evaluation--error-analysis)
-9. [Presentations](#presentations)
-10. [Weekly Reports](#weekly-reports)
+9. [Deep Learning Introduction](#9-deep-learning-introduction)
+10. [Presentations](#presentations)
+11. [Weekly Reports](#weekly-reports)
 
 
 ##  Dizin Yapısı ve Modüller
@@ -60,6 +61,12 @@ Klasör: `08_model_evaluation/`
 
 * `08_model_evaluation.ipynb`: Iris sınıflandırma modellerinin eğitim/test başarımlarını karşılaştırma, aşırı öğrenme (overfitting) kontrolü, confusion matrix üretimi ve hatalı tahminlerin (örneğin test 14 ve 29. indeksler) hata analizi.
 
+### 9. Deep Learning Introduction
+
+*Klasör: `09_deep_learning/`*
+
+* `09_deep_learning_concepts.md` : Yapay sinir ağları temel kavramları (Neuron, Layer, Weight, Activation, Epoch, Loss), CNN/RNN/Transformer mimarilerine giriş ve ML–DL farkı notları.
+* `09_deep_learning_intro.ipynb` : Keras/TensorFlow (`Sequential` API) ile ikili sınıflandırma modeli kurma, kod akışını Input, Model Tanımı, Training ve Prediction olarak 4 bölümde inceleme ve performans değerlendirmesi.
 
 #### Presentations
 
@@ -79,6 +86,8 @@ Klasör: `weekly_reports/`
 - `06_weekly_report.pdf`
 - `07_weekly_report.pdf`
 - `08_weekly_report.pdf`
+- `09_weekly_report.pdf`
+- 
 ## Kullanılan Araçlar 
 * **Diller:** Python
 * **Ortamlar:** Google Colab
