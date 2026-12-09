@@ -40,7 +40,7 @@ Transformer: Ardışık verileri (özellikle metinleri) kelime kelime sırayla b
 
 Batch Size:
 
-Eğitim veri setinin modele tek seferde beslenen alt parça (grup) büyüklüğüdür. Ağırlıklar tüm veri seti bittiğinde değil, her bir batch işlendikten sonra güncellenir.
+Eğitim veri setinin modele tek seferde beslenen alt parça büyüklüğüdür. Ağırlıklar tüm veri seti bittiğinde değil, her bir batch işlendikten sonra güncellenir.
 
 Epoch ile farkı:
 
