@@ -52,13 +52,9 @@ Etiketsiz verileri özellik benzerliklerine göre kümelere ayırır. Denetimsiz
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 1. Classification (Sınıflandırma) Örneği
    
-E-posta gelen kutusuna gelen mesajın Spam / İstenmeyen olup olmadığının filtrelenmesi.
-
 Input:
 
-Müşterinin yazdığı yorum metni ve yorumdaki anahtar kelimeler.
-
-Verilen yıldız puanı
+Müşterinin yazdığı yorum metni ve yorumdaki anahtar kelimeler
 
 Satıcının puanı ve kargo teslim süresi
 
@@ -66,12 +62,12 @@ Satıcının puanı ve kargo teslim süresi
 
 Output:
 
-İkili (binary) etiket: Olumlu Yorum (1) veya Olumsuz Yorum (0) 
+İkili (binary) etiket: Olumlu Yorum (1) veya Olumsuz Yorum (0)
 
 Neden Bu Problem Türü: Modelden beklenen sonuç sürekli bir sayı değil, yorumu önceden belirlenmiş kesikli sınıflardan birine yerleştirmektir. Geçmiş Trendyol yorumlarında hangi yorumların olumlu/olumsuz olduğu bilindiği için denetimli öğrenme (supervised learning) kapsamında bir sınıflandırma (classification) problemidir.
 
 
-3. Regression (Regresyon) Örneği
+2. Regression (Regresyon) Örneği
    
 Evden işe veya okula giderken yola çıkış saatine, trafiğe ve hava durumuna bakarak varış süresini (dakika olarak) tahmin etmek.
 
@@ -89,7 +85,7 @@ Toplam yolculuk süresi
 
 Neden Bu Problem Türü: Tahmin edilen hedef değişken (yolculuk süresi), belirli kategorik sınıflar değil; sayı doğrusu üzerinde sürekli ve ara değerler alabilen sayısal bir büyüklüktür. Geçmiş yolculuk süreleri bilindiği için denetimli regresyon (regression) problemidir.
 
-5. Clustering (Kümeleme) Örneği
+3. Clustering (Kümeleme) Örneği
 
 Bir kütüphanedeki veya kitaplıktaki kitapları hiçbir etiket vermeden uzunluğuna, konularına ve ne sıklıkla okunduğuna bakarak benzer gruplara ayırmak.
 
