@@ -60,6 +60,8 @@ Satıcının puanı ve kargo teslim süresi
 
 Ürünün iade edilip edilmediği
 
+Not: Yıldız puanı girdi olarak çıkarıldı. Çünkü yorumun olumlu mu olumsuz mu olduğunu doğrudan yansıttığı için modelin gerçek metin ve süreç örüntülerini öğrenmek yerine hedefi ele veren bu bilgiye dayanarak kestirme yol izlemesine yani kopya çekmesine yol açar.
+
 Output:
 
 İkili (binary) etiket: Olumlu Yorum (1) veya Olumsuz Yorum (0)
