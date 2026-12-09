@@ -38,3 +38,11 @@ RNN (Recurrent Neural Networks / Yinelemeli Sinir Ağları): Metin veya zaman se
 
 Transformer: Ardışık verileri (özellikle metinleri) kelime kelime sırayla beklemek yerine aynı anda işleyebilen ve Self-Attention mekanizması sayesinde bir cümledeki kelimelerin birbirleriyle olan ilişkisini uzak mesafede olsalar bile yakalayabilen modern sinir ağı mimarisidir.
 
+Batch Size:
+
+Eğitim veri setinin modele tek seferde beslenen alt parça (grup) büyüklüğüdür. Ağırlıklar tüm veri seti bittiğinde değil, her bir batch işlendikten sonra güncellenir.
+
+Epoch ile farkı:
+
+Epoch tüm eğitim veri setinin baştan sona bir kez işlenmesini ifade ederken, batch size bu veri setinin tek bir güncelleme adımında kaç örnekten oluşan küçük gruplar hâlinde işleneceğini belirler.
+
