@@ -18,8 +18,9 @@ Bu depo, yapay zeka ve veri bilimi staj programı sürecinde gerçekleştirilen 
 7. [First ML Model](#7-first-ml-model)
 8. [Model Evaluation & Error Analysis](#8-model-evaluation--error-analysis)
 9. [Deep Learning Introduction](#9-deep-learning-introduction)
-10. [Presentations](#presentations)
-11. [Weekly Reports](#weekly-reports)
+10. [Generative AI & LLM Temelleri](#10-generative-ai--llm-temelleri)
+11. [Presentations](#presentations)
+12. [Weekly Reports](#weekly-reports)
 
 
 ##  Dizin Yapısı ve Modüller
@@ -68,6 +69,13 @@ Klasör: `08_model_evaluation/`
 * `09_deep_learning_concepts.md` : Yapay sinir ağları temel kavramları (Neuron, Layer, Weight, Activation, Epoch, Loss), CNN/RNN/Transformer mimarilerine giriş ve ML–DL farkı notları.
 * `09_deep_learning_intro.ipynb` : Keras/TensorFlow (`Sequential` API) ile ikili sınıflandırma modeli kurma, kod akışını Input, Model Tanımı, Training ve Prediction olarak 4 bölümde inceleme ve performans değerlendirmesi.
 
+
+### 10. Generative AI & LLM Temelleri
+
+Klasör: `10_genai/`
+
+* `10_prompt_engineering_mini_guide.pdf`: Eksik veri doldurma sorusu üzerinden Basit, Role-Based ve Structured prompt karşılaştırması, attention bağlam bağlantısı ve kontrol soruları değerlendirmesi.
+
 #### Presentations
 
 Klasör: `presentations/`
@@ -87,7 +95,9 @@ Klasör: `weekly_reports/`
 - `07_weekly_report.pdf`
 - `08_weekly_report.pdf`
 - `09_weekly_report.pdf`
-- 
+- `10_weekly_report.pdf`
+
+
 ## Kullanılan Araçlar 
 * **Diller:** Python
 * **Ortamlar:** Google Colab
