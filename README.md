@@ -19,8 +19,9 @@ Bu depo, yapay zeka ve veri bilimi staj programı sürecinde gerçekleştirilen 
 8. [Model Evaluation & Error Analysis](#8-model-evaluation--error-analysis)
 9. [Deep Learning Introduction](#9-deep-learning-introduction)
 10. [Generative AI & LLM Temelleri](#10-generative-ai--llm-temelleri)
-11. [Presentations](#presentations)
-12. [Weekly Reports](#weekly-reports)
+11. [RAG & Retrieval-Augmented Generation](#11-rag--retrieval-augmented-generation)
+12. [Presentations](#presentations)
+13. [Weekly Reports](#weekly-reports)
 
 
 ##  Dizin Yapısı ve Modüller
@@ -76,6 +77,12 @@ Klasör: `10_genai/`
 
 * `10_prompt_engineering_mini_guide.pdf`: Eksik veri doldurma sorusu üzerinden Basit, Role-Based ve Structured prompt karşılaştırması, attention bağlam bağlantısı ve kontrol soruları değerlendirmesi.
 
+
+### 11. RAG & Retrieval-Augmented Generation
+*Klasör: `11_rag/`*
+* `11_rag_architecture.pdf`: Retrieval-Augmented Generation (RAG) mimarisi, belge parçalama (chunking), embedding ve vektör tabanlı erişim akışı özeti.
+
+
 #### Presentations
 
 Klasör: `presentations/`
@@ -83,6 +90,7 @@ Klasör: `presentations/`
 * `01_Presentation.pdf`
 * `04_presentation.pdf`
 * `08_ilk_machine_learning_modelim_sunum.pdf`
+* `11_attention_responsible_ai_sunum.pdf`
 
 ### Weekly Reports
 Klasör: `weekly_reports/`
@@ -96,7 +104,7 @@ Klasör: `weekly_reports/`
 - `08_weekly_report.pdf`
 - `09_weekly_report.pdf`
 - `10_weekly_report.pdf`
-
+- `11_weekly_report.pdf`
 
 ## Kullanılan Araçlar 
 * **Diller:** Python
