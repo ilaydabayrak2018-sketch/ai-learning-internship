@@ -1,5 +1,7 @@
 # 12. Hafta – Final Projesi: Mini RAG Asistanı (Kaynak ve Test Dokümanı)
 
+**Tema:** Türk Borçlar Kanunu (seçili kira/hizmet maddeleri), iş/çalışma ilişkileri temel kavramları ve mesafeli sözleşmeler mevzuatına dayalı kapsam-sınırlı Mini RAG Asistanı
+
 ## Kontrol Maddesi
 
 | Kontrol Maddesi | 6098 sayılı TBK (1.5.6098.pdf) *(Sadece 60-96 sayfa arası)* | VGM Tip Sözleşme & Şartname (vakif-tasinmazlarin-kiraya-verilme-tip-sozlesmesi-ve-genel-sartnamesi.pdf) | ÇSGB Sözleşme Türleri Yayını (iş-kanunları-ve-türk-borçlar-kanuna-göre-sözleşme-türleri.pdf) | ILO İş Kanunu Rehberi (İş Kanunu Temel Kavramlar_01_07_2026.pdf) | Ticaret Bakanlığı Mesafeli Sözleşmeler (575c6563fca6dc205ef582989cec3272.pdf) |
