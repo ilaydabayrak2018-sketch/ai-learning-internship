@@ -17,7 +17,7 @@
 
 ## Test Soruları
 
-| # | Test Sorusu | Beklenen Cevap | PDF | Sayfa - Kaynak |
+|  | Test Sorusu | Beklenen Cevap | PDF | Sayfa - Kaynak |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Konut ve çatılı işyeri kiralarında kiracıya güvence verme borcu getirilirse bu güvence en fazla ne kadar olabilir? | Üç aylık kira bedelini aşamaz. | 60 96 sayfa arası.pdf | (Madde 342) |
 | 2 | Kiracı, kiralananın tesliminden sonra muaccel olan kira bedelini veya yan gideri ödemezse konut ve çatılı işyeri kiralarında yazılı olarak en az kaç gün süre verilir? | En az otuz gün (diğer kiralarda en az on gün); süre yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar. | 60 96 sayfa arası.pdf | (Madde 315) |
