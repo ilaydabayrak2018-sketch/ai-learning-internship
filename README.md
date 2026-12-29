@@ -20,8 +20,9 @@ Bu depo, yapay zeka ve veri bilimi staj programı sürecinde gerçekleştirilen 
 9. [Deep Learning Introduction](#9-deep-learning-introduction)
 10. [Generative AI & LLM Temelleri](#10-generative-ai--llm-temelleri)
 11. [RAG & Retrieval-Augmented Generation](#11-rag--retrieval-augmented-generation)
-12. [Presentations](#presentations)
-13. [Weekly Reports](#weekly-reports)
+12. [12. Hafta – Final Projesi: Mini RAG Asistanı](#12-hafta--final-projesi-mini-rag-asistanı)
+13. [Presentations](#presentations)
+14. [Weekly Reports](#weekly-reports)
 
 
 ##  Dizin Yapısı ve Modüller
@@ -82,6 +83,10 @@ Klasör: `10_genai/`
 *Klasör: `11_rag/`*
 * `11_rag_architecture.pdf`: Retrieval-Augmented Generation (RAG) mimarisi, belge parçalama (chunking), embedding ve vektör tabanlı erişim akışı özeti.
 
+
+### 12. Final Projesi: Mini RAG Asistanı
+*Klasör: `12_final_projesi/`*
+* `mini_rag_test_ve_kaynak_dokumani.docx`: Kira, hizmet ve mesafeli sözleşmeler mevzuatı teması için 5 kamuya açık PDF kaynağının kontrol listesi değerlendirmesi ve 8 soruluk test tablosu.
 
 #### Presentations
 
